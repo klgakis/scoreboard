@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+}
+
+.teams, .score, .btns {
+    margin: 10px 0;
+}
+
+.teams {
+    color: white;
+    text-align: center;
+    font-family: Verdana;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    margin: 10px;
+    background: #1B244A;
+    gap: 70px;
+}
+
+.score {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-size: 50px;
+    background-color: black;
+    height: 120px;
+    font-family: Cursed Timer ULiL;
+}
+
+.increase-btn {
+    background: #1B244A;
+    color: white;
+    border: 1px solid white;
+    height: 45px;
+    width: 45px;
+}
